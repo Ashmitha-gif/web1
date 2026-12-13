@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html" class="active">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+        <button id="themeToggle" class="btn-small">Dark Mode</button>
+    </nav>
+
+    <main class="container card">
+        <div class="header-row">
+            <div>
+                <h1>Sri Ashmitha</h1>
+                <p>Bengaluru, Karnataka | sriashmitham@gmail.com | +91 8088299906</p>
+            </div>
+            <button id="printBtn" class="btn">Print / Save PDF</button>
+        </div>
+
+        <section class="section">
+            <h2 class="toggle-header">Career Objective <span>&#9662;</span></h2>
+            <div class="section-content">
+                <p>Motivated Computer Science Engineering undergraduate seeking opportunities to apply software development, problem-solving, and web engineering skills to build impactful real-world applications.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="toggle-header">Education <span>&#9662;</span></h2>
+            <div class="section-content">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Score / CGPA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.E. in Computer Science & Engineering</td>
+                            <td>Bangalore institute of technology (BIT)</td>
+                            <td>2024 – 2028</td>
+                            <td>9.07 CGPA</td>
+                        </tr>
+                        <tr>
+                            <td>Class XII (PUC / state)</td>
+                            <td>Sri vidyaniketan PU college</td>
+                            <td>2022-2024</td>
+                            <td>97.3%</td>
+                        </tr>
+                        <tr>
+                            <td>Class X (CBSE)</td>
+                            <td>Sri Vidyaniketan public school</td>
+                            <td>2022</td>
+                            <td>94%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="toggle-header">Technical Skills <span>&#9662;</span></h2>
+            <div class="section-content">
+                <ul class="skills-list">
+                    <li><strong>Languages:</strong> C++, Java, Python, JavaScript, C</li>
+                    <li><strong>Web Technologies:</strong> HTML5, CSS3, jQuery, REST APIs</li>
+                    <li><strong>Tools & OS:</strong> Git, VS Code, NS2</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="toggle-header">Academic Projects <span>&#9662;</span></h2>
+            <div class="section-content">
+                <ul>
+                    <li><strong>Robotic Warehouse Command Interpreter:</strong> Designed a formal language command simulator applying Finite Automata, Context-Free Grammars, Pushdown Automata, and Turing Machines.</li>
+                    <li><strong>Network Traffic Simulator:</strong> Simulated TCP/UDP routing protocols and analyzed packet throughput using NS2 and AWK scripts.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Portfolio. Built with HTML, CSS & jQuery.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
